@@ -10,7 +10,7 @@ Boss: Dungeon... master?
     6: players lose 3 strength this turn, shuffle 3 burns in their draw pile
     
 Boss: Snake Swarm
-    - a LOT of enemies, applying poison and dealing chip damage. 
+    - a LOT of enemies, applying poison and dealing chip damage. (a lot of multihits)
     - every 3rd turn, two combine into a Super swarm, switching poison + chip damage to [Big hit and appling debuffs)
     
 Boss: Earth Elemental
@@ -66,4 +66,12 @@ Hallways
     Giant Bat
         - Starts with 2 flying, lowers damage taken and increasing block gained. lower when hit
          #1: Block + small hit > medium hit > apply weak + block > apply vulnerable 
-     
+         
+    Living Cage
+        - on player turn end, traps a random card from the players hand, turning it into a status card if the players didnt deal enough damage
+        #1: small hit, apply weak > medium hit > small hit > players loses 1 strength 
+    
+    Torture Device (x2)
+        - When under 50% hp, self gain 1 weak every turn
+        #1: block + medium hit >  gain strength + block > multihit > small hit
+        #2: multihit x2 + gain strength > give a 1 cost that deals damage on turn end > small hit + block > medium hit
