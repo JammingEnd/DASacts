@@ -1,0 +1,69 @@
+Act 1: Dungeon
+
+Boss: Dungeon... master?
+    - random apply 1 of 6 effects
+    1: sort your draw pile from most expensive to least
+    2: Skills costs 1 more energy, powers 1 less
+    3: Gains block equal to 3x energy spend this turn
+    4: Cycle a [Nat1] in their draw pile (nat1: next attack deals no damage)
+    5: Boss gains 1 weak and 1 vulnerable 
+    6: players lose 3 strength this turn, shuffle 3 burns in their draw pile
+    
+Boss: Snake Swarm
+    - a LOT of enemies, applying poison and dealing chip damage. 
+    - every 3rd turn, two combine into a Super swarm, switching poison + chip damage to [Big hit and appling debuffs)
+    
+Boss: Earth Elemental
+    - cycles between;
+    1: gain block, apply frail
+    2: deal big hit. If block persisted, gain intangible 
+    3: multihit 
+    4: Summon Flying rock (deals damage and lowers Strength, dies afterwards)
+    
+Elite: Zealot
+    - Gains Vigor when hit by attacks
+    Cycle;
+    1: Apply weak, gain block
+    2: deal single hit
+    3: multihit 
+    4: Apply Debuff that, when playing a skill, gives zealot Vigor
+    
+Elite: Black Slime
+    - Dealing damage to the black slime lowers dex and strength, unless you have block, then you take 3 damage
+    Cycle: 
+    1: deal medium hit
+    2: heal
+    3: deal small multihit
+    4: big single hit
+    5: block, apply frail
+    
+Elite: Skull Sentries
+    - Multienemy fight
+    - There are 4 different skulls (colors)
+    Blue: each turn, a random skull gains 1 dex
+    Red: each turn, a random skull gains 1 strength
+    Yellow: on death, all skulls gain plating
+    Green: When hit, all skulls heal a little HP
+    
+    Cycles;
+    Blue: small multihit x3 > block > apply frail + small hit
+    Red: Apply Vulnerable + all lose 1 strength that turn > medium hit > multihit x2 > give 2 burns
+    Yellow: medium hit > gain strength + block > multihit x2
+    Green: Block > apply weak + multihit x2 > block + small hit > give 3 dazed
+    
+Hallways
+    Dungeon Gnomes (2x)
+        #1: medium hit > block > multihit x3 + apply weak
+        #2: Block + give status that lowers damage while in hand > medium hit > small hit 
+        
+    
+    Zombie (x3)
+        - When a zombie dies, other zombies gain strength and vulnerable
+        #1: small hit + block > multihit x2 > apply weak
+        #2: give a 1 cost "must be played first" status in draw pile > block > big hit > block + gain strength
+        #3: small hit > medium hit + gain vigor > gain vigor
+        
+    Giant Bat
+        - Starts with 2 flying, lowers damage taken and increasing block gained. lower when hit
+         #1: Block + small hit > medium hit > apply weak + block > apply vulnerable 
+     

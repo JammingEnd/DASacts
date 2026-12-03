@@ -1,0 +1,11 @@
+{
+  "id": "DASacts",
+  "name": "Dungeons and Spires: Acts and Ancients",
+  "author": "Jammingend",
+  "description": "The acts and Ancient part of my DND experience.",
+  "version": "v0.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [{"id": "BaseLib", "min_version": "3.3.0"}],
+  "affects_gameplay": true
+}
