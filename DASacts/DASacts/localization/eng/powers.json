@@ -1,3 +1,8 @@
 {
-  
+  "DASACTS-ZEALOT_ATTACK_DEBUFF_POWER.description": "Take more damage from an Attack.",
+  "DASACTS-ZEALOT_ATTACK_DEBUFF_POWER.smartDescription": "Take {Amount} more damage from the next Attack.",
+  "DASACTS-ZEALOT_ATTACK_DEBUFF_POWER.title": "Zealot Vigor",
+  "DASACTS-ZEALOT_ATTACK_POWER.description": "Playing Attacks on this enemy gives makes you take more damage from the next Attack.\nIs lost on casting Blessing.",
+  "DASACTS-ZEALOT_ATTACK_POWER.smartDescription": "Playing Attacks on this enemy gives makes you take {Amount} more damage from the next Attack.",
+  "DASACTS-ZEALOT_ATTACK_POWER.title": "Pure Zealotry"
 }

@@ -26,7 +26,7 @@ Elite: Zealot
     1: Apply weak, gain block
     2: deal single hit
     3: multihit 
-    4: Apply Debuff that, when playing a skill, gives zealot Vigor
+    4: Increase self buff, apply 2 vulnerable
     
 Elite: Black Slime
     - Dealing damage to the black slime lowers dex and strength, unless you have block, then you take 3 damage

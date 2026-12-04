@@ -8,6 +8,7 @@
         <AppOutputBase>$(MSBuildProjectDirectory)\</AppOutputBase>
         <PathMap>$(AppOutputBase)=.\</PathMap>
         <GodotDisabledSourceGenerators>GodotPluginsInitializer</GodotDisabledSourceGenerators>
+        <LangVersion>latest</LangVersion>
     </PropertyGroup>
 
     <PropertyGroup>
@@ -60,9 +61,13 @@
     </ItemGroup>
 
     <ItemGroup>
+        <Folder Include="DASactsCode\Acts\Dungeon\Encounters\Boss\" />
         <Folder Include="DASacts\images\card_portraits\big\"/>
+        <Folder Include="DASacts\images\map\map_bgs\dungeon\" />
         <Folder Include="DASacts\images\powers\big\"/>
         <Folder Include="DASacts\images\relics\big\"/>
+        <Folder Include="DASacts\images\ui\run_history\" />
+        <Folder Include="DASacts\monsters\dungeon_elites\" />
     </ItemGroup>
 
     <ItemGroup>

@@ -1,0 +1,46 @@
+using BaseLib.Abstracts;
+using Godot;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Unlocks;
+
+namespace DASacts.DASactsCode.Acts.Dungeon;
+
+public sealed class DungeonAct() : CustomActModel(1)
+{
+    public override int Index => 0;
+
+    public override bool IsDefault => false;
+    
+    public override IEnumerable<EncounterModel> GenerateAllEncounters()
+    {
+        return
+        [
+        ];
+    }
+    public override IEnumerable<AncientEventModel> AllAncients => Act1Ancients;
+    
+    public override Color MapTraveledColor => new("28231D");
+    public override Color MapUntraveledColor => new("877256");
+    public override Color MapBgColor => new("A78A67");
+
+    public override IEnumerable<EventModel> AllEvents { get; }
+    protected override string CustomMapTopBgPath => "res://DASacts/images/map/map_bgs/dungeon/map_top_dungeon.png";
+    protected override string CustomMapMidBgPath => "res://DASacts/images/map/map_bgs/dungeon/map_middle_dungeon.png";
+    protected override string CustomMapBotBgPath => "res://DASacts/images/map/map_bgs/dungeon/map_bottom_dungeon.png";
+    protected override string CustomRestSiteBackgroundPath { get; }
+    
+    public override bool IsUnlocked(UnlockState unlockState)
+    {
+        return true;
+    }
+
+    public override bool Equals(object? obj)
+    {
+        return obj is DungeonAct;
+    }
+
+    public override int GetHashCode()
+    {
+        return typeof(DungeonAct).GetHashCode();
+    }
+}

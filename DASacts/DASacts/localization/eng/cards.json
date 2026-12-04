@@ -1,3 +1,4 @@
 {
-  
+  "DASACTS-DROOL_CARD.description": "Lose {Damage:diff()} HP.\nLowers Damage by 1 while in your hand.",
+  "DASACTS-DROOL_CARD.title": "Drool"
 }

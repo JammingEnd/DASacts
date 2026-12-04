@@ -68,4 +68,17 @@ public static class StringExtensions
     {
         return Path.Join(MainFile.ResPath, "images", "charui", path);
     }
+    public static string? EncounterScenePath(this string item)
+    {
+        return Path.Join(MainFile.ResPath, "scenes", "encounters", item + ".tscn");
+    }
+    public static string? RunHistoryIconPath(this string item)
+    {
+        return Path.Join(MainFile.ResPath, "images", "ui", "run_history", item + ".png");
+    }
+
+    public static string? RunHistoryIconOutlinePath(this string item)
+    {
+        return Path.Join(MainFile.ResPath, "images", "ui", "run_history", item + ".png");
+    }
 }
