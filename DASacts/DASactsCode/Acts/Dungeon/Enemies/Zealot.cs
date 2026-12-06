@@ -12,14 +12,14 @@ using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 namespace DASacts.DASactsCode.Acts.Dungeon.Enemies;
 public sealed class Zealot : CustomMonsterModel
 {
-    public override int MinInitialHp => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 64, 60);
-    public override int MaxInitialHp => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 70, 67);
+    public override int MinInitialHp => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 111, 105);
+    public override int MaxInitialHp => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 120, 115);
     
     private int VigorAmount => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 2, 1);
     private int GuidanceDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 12, 10);
     private int WrathDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 4, 3);
     
-    protected override string VisualsPath => "res://DASacts/monsters/dungeon_elites/zealot.tscn";
+    public override string? CustomVisualPath => "res://DASacts/monsters/dungeon_elites/zealot.tscn";
 
     public override async Task AfterAddedToRoom()
     {

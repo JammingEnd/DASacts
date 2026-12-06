@@ -1,4 +1,6 @@
 {
   "DASACTS-DROOL_CARD.description": "Lose {Damage:diff()} HP.\nLowers Damage by 1 while in your hand.",
-  "DASACTS-DROOL_CARD.title": "Drool"
+  "DASACTS-DROOL_CARD.title": "Drool",
+  "DASACTS-RUBBLE_CARD.description": "Lose 1 [gold]Frail[/gold], can only be played if you have [gold]Block[/gold].\nAt the end of your turn, is this is in your [gold]Hand[/gold], gain 1 [gold]Weak[/gold].",
+  "DASACTS-RUBBLE_CARD.title": "Rubble"
 }

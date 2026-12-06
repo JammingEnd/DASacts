@@ -21,7 +21,7 @@ public sealed class DungeonGnomeDumb : CustomMonsterModel
     private int SlapDamage = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 8, 7);
     
 
-    protected override string VisualsPath => "res://DASacts/monsters/dungeon_gnomes/dumb_gnome.tscn";
+    public override string? CustomVisualPath => "res://DASacts/monsters/dungeon_gnomes/dumb_gnome.tscn";
     
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
@@ -29,7 +29,7 @@ public sealed class DungeonGnomeDumb : CustomMonsterModel
 
         var droolState = new MoveState(
             "DROOL",
-            DroolMove, [new DefendIntent(), new CardDebuffIntent()]
+            DroolMove, [new DefendIntent(), new StatusIntent(1)]
         );
 
         var spitState = new MoveState(
@@ -56,7 +56,7 @@ public sealed class DungeonGnomeDumb : CustomMonsterModel
     private async Task DroolMove(IReadOnlyList<Creature> targets)
     {
         await CreatureCmd.GainBlock(Creature, DroolBlock, ValueProp.Move, null);
-        await CardPileCmd.AddToCombatAndPreview<DroolCard>(targets, PileType.Discard, 1, null);
+        await CardPileCmd.AddToCombatAndPreview<DroolCard>(targets, PileType.Discard, 2, null);
     }  
     
     private async Task SpitMove(IReadOnlyList<Creature> targets)

@@ -16,9 +16,9 @@ Boss: Snake Swarm
 Boss: Earth Elemental
     - cycles between;
     1: gain block, apply frail
-    2: deal big hit. If block persisted, gain intangible 
+    2: deal big hit + players gain Status card (Lose frail [can only be played if block is present], gain 1 weak if in your hand)
     3: multihit 
-    4: Summon Flying rock (deals damage and lowers Strength, dies afterwards)
+    4: Summon Flying rock (Grows in damage and health, deals damage equal to half its health on death)
     
 Elite: Zealot
     - Gains Vigor when hit by attacks
@@ -56,6 +56,8 @@ Hallways
         #1: medium hit > block > multihit x3 + apply weak
         #2: Block + give status that lowers damage while in hand > medium hit > small hit 
         
+        #3: charge > hard hit + give highest HP ally 1 artifact > small hit 
+        #4: Gain Vigor + apply weak > give 1 strength to all allies + gain block > big hit  
     
     Zombie (x3)
         - When a zombie dies, other zombies gain strength and vulnerable

@@ -1,5 +1,9 @@
 {
   "DASACTS-DUNGEON_GNOME_ANGRY.name": "Angry Dungeon Gnome",
   "DASACTS-DUNGEON_GNOME_DUMB.name": "Dumb Dungeon Gnome",
-  "DASACTS-ZEALOT.name": "Zealot"
+  "DASACTS-DUNGEON_GNOME_SMART.name": "Smart Dungeon Gnome",
+  "DASACTS-DUNGEON_GNOME_HIGH.name": "Baked Dungeon Gnome",
+  "DASACTS-ZEALOT.name": "Zealot",
+  "DASACTS-EARTH_ELEMENTAL.name": "Earth Elemental",
+  "DASACTS-EARTH_ELEMENTAL_BOULDER.name": "Boulder"
 }

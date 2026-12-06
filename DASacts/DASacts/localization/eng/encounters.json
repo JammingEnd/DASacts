@@ -1,6 +1,12 @@
 {
   "DASACTS-GNOMES_WEAK.loss": "The great army of [gold]{encounter}[/gold] defeated {character}!!",
   "DASACTS-GNOMES_WEAK.title": "Gnomes!",
+  "DASACTS-GNOMES_NORMAL.loss": "Clearly, the gnomes are smarter than {character",
+  "DASACTS-GNOMES_NORMAL.title": "Gnomes!!",
+  "DASACTS-GNOMES_HARD.loss": "How did {character} die to [gold]{encounter}[/gold]?",
+  "DASACTS-GNOMES_HARD.title": "Gnomes!!!",
   "DASACTS-ZEALOT_ELITE.loss": "How did {character} die to [gold]{encounter}[/gold]?",
-  "DASACTS-ZEALOT_ELITE.title": "Zealot"
+  "DASACTS-ZEALOT_ELITE.title": "Zealot",
+  "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.loss": "How did {character} die to [gold]{encounter}[/gold]?",
+  "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.title": "Earth Elemental"
 }

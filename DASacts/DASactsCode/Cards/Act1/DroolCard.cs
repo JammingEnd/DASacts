@@ -16,8 +16,14 @@ public class DroolCard() : DASactsCard(0, CardType.Status, CardRarity.Status, Ta
 {
     public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
     {
+        if (props != ValueProp.Move)
+        {
+            return 0;
+            
+        }
         if (dealer == Owner.Creature && cardSource != null && Pile?.Type == PileType.Hand)
         {
+            
             return -1;
         }
 

@@ -61,13 +61,15 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="DASactsCode\Acts\Dungeon\Encounters\Boss\" />
         <Folder Include="DASacts\images\card_portraits\big\"/>
         <Folder Include="DASacts\images\map\map_bgs\dungeon\" />
         <Folder Include="DASacts\images\powers\big\"/>
         <Folder Include="DASacts\images\relics\big\"/>
         <Folder Include="DASacts\images\ui\run_history\" />
+        <Folder Include="DASacts\monsters\dungeon_boss\" />
         <Folder Include="DASacts\monsters\dungeon_elites\" />
+        <Folder Include="DASacts\scenes\backgrounds\dungeon\" />
+        <Folder Include="DASacts\scenes\effects\" />
     </ItemGroup>
 
     <ItemGroup>

@@ -79,6 +79,11 @@ public static class StringExtensions
 
     public static string? RunHistoryIconOutlinePath(this string item)
     {
-        return Path.Join(MainFile.ResPath, "images", "ui", "run_history", item + ".png");
+        return Path.Join(MainFile.ResPath, "images", "ui", "run_history", item + "_outline.png");
+    }
+
+    public static string RunHistoryIconBasePath(this string item)
+    {
+        return Path.Join(MainFile.ResPath, "images", "ui", "run_history", item);
     }
 }

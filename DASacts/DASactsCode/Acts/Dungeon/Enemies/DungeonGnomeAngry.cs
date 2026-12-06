@@ -19,18 +19,8 @@ public sealed class DungeonGnomeAngry : CustomMonsterModel
     private int HeadbutDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 9, 7);
     private int ThrowDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 3, 2);
     private int HardenBlock => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 8, 6);
-
-    public bool HeadbutFirst
-    {
-        get;
-        set
-        {
-            AssertMutable();
-            field = value;
-        }
-    }
     
-    protected override string VisualsPath => "res://DASacts/monsters/dungeon_gnomes/angry_gnome.tscn";
+    public override string? CustomVisualPath => "res://DASacts/monsters/dungeon_gnomes/angry_gnome.tscn";
 
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
@@ -57,10 +47,8 @@ public sealed class DungeonGnomeAngry : CustomMonsterModel
         states.Add(headbutState);
         states.Add(hardenState);
         states.Add(ThrowState);
-
-        var initialState = HeadbutFirst ? headbutState : hardenState;
         
-        return new  MonsterMoveStateMachine(states, initialState);
+        return new  MonsterMoveStateMachine(states, headbutState);
     }
 
     private async Task HeadbutMove(IReadOnlyList<Creature> targets)

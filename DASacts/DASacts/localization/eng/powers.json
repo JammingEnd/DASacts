@@ -4,5 +4,8 @@
   "DASACTS-ZEALOT_ATTACK_DEBUFF_POWER.title": "Zealot Vigor",
   "DASACTS-ZEALOT_ATTACK_POWER.description": "Playing Attacks on this enemy gives makes you take more damage from the next Attack.\nIs lost on casting Blessing.",
   "DASACTS-ZEALOT_ATTACK_POWER.smartDescription": "Playing Attacks on this enemy gives makes you take {Amount} more damage from the next Attack.",
-  "DASACTS-ZEALOT_ATTACK_POWER.title": "Pure Zealotry"
+  "DASACTS-ZEALOT_ATTACK_POWER.title": "Pure Zealotry",
+  "DASACTS-BOULDER_POWER.description": "",
+  "DASACTS-BOULDER_POWER.smartDescription": "Grows tougher every turn and giving [gold]Earth Elemental[/gold] strength.\nOn death, deal damage equal to it's [gold]Max HP[/gold].",
+  "DASACTS-BOULDER_POWER.title": "Boulder"
 }
