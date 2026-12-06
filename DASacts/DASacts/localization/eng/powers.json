@@ -7,5 +7,11 @@
   "DASACTS-ZEALOT_ATTACK_POWER.title": "Pure Zealotry",
   "DASACTS-BOULDER_POWER.description": "",
   "DASACTS-BOULDER_POWER.smartDescription": "Grows tougher every turn and giving [gold]Earth Elemental[/gold] strength.\nOn death, deal damage equal to it's [gold]Max HP[/gold].",
-  "DASACTS-BOULDER_POWER.title": "Boulder"
+  "DASACTS-BOULDER_POWER.title": "Boulder",
+  "DASACTS-ZOMBIE_POWER.description": "",
+  "DASACTS-ZOMBIE_POWER.smartDescription": "When this creature dies, all allies gain half:{Amount} [gold]Strength[/gold] and {Amount} [gold]Regeneration[/gold].",
+  "DASACTS-ZOMBIE_POWER.title": "Rotten Allegiance",
+  "DASACTS-LIVING_CAGE_POWER.description": "",
+  "DASACTS-LIVING_CAGE_POWER.smartDescription": "At the start of your turn, [gold]Living Cage[/gold] grabs a card from your [gold]Hand[/gold]. After dealing {Amount} damage, the card is released. Otherwise it's [gold]Exhausted[/gold].",
+  "DASACTS-LIVING_CAGE_POWER.title": "Cage of consumption"
 }

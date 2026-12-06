@@ -1,8 +1,16 @@
-[gd_scene load_steps=4 format=3 uid="uid://cgub7hg5ywf5d"]
+[gd_scene load_steps=12 format=3 uid="uid://cgub7hg5ywf5d"]
 
 [ext_resource type="Texture2D" uid="uid://diitildhkjych" path="res://DASacts/images/rooms/dungeon/dungeon_rest_site_bg.png" id="1_2vame"]
 [ext_resource type="Texture2D" uid="uid://b0ef4h2h13fdl" path="res://DASacts/images/rooms/dungeon/dungeon_rest_site_l_log.png" id="2_vv7r8"]
 [ext_resource type="Texture2D" uid="uid://cbefxg0euusl7" path="res://DASacts/images/rooms/dungeon/dungeon_rest_site_r_log.png" id="3_cw2k3"]
+[ext_resource type="PackedScene" uid="uid://babyokywl2mlb" path="res://DASacts/scenes/effects/rest_site_lighting.tscn" id="4_vv7r8"]
+[ext_resource type="Script" uid="uid://de1yusfcjpgig" path="res://DASacts/scenes/effects/NParticleSystemUpscaler.cs" id="5_cw2k3"]
+[ext_resource type="Texture2D" uid="uid://npr3o1hg2qv6" path="res://DASacts/scenes/effects/rest_site_light_texture.png" id="5_gmyu7"]
+[ext_resource type="Curve" path="res://DASacts/scenes/effects/CurveX.tres" id="6_rmray"]
+[ext_resource type="Curve" path="res://DASacts/scenes/effects/CurveY.tres" id="7_w4j2g"]
+[ext_resource type="Gradient" uid="uid://cfoksv6wlu6aa" path="res://DASacts/scenes/effects/ColorRamp.tres" id="8_4gevy"]
+[ext_resource type="Texture2D" uid="uid://cui0sojgoif5j" path="res://DASacts/scenes/effects/glory_rest_site_fire.png" id="10_5vh2x"]
+[ext_resource type="Texture2D" uid="uid://ucb1cwnrfurx" path="res://DASacts/scenes/effects/fire.png" id="11_rmray"]
 
 [node name="DungeonRestSite" type="Control"]
 layout_mode = 3
@@ -15,10 +23,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -603.0
-offset_top = -184.0
-offset_right = 2161.0
-offset_bottom = 1112.0
+offset_left = -541.0
+offset_top = -108.0
+offset_right = 2223.0
+offset_bottom = 1188.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_2vame")
@@ -26,20 +34,63 @@ expand_mode = 1
 
 [node name="RestSiteLLog" type="TextureRect" parent="."]
 layout_mode = 0
-offset_left = 400.0
-offset_top = 433.00003
-offset_right = 715.0
-offset_bottom = 634.0
+offset_left = 462.0
+offset_top = 509.00003
+offset_right = 777.0
+offset_bottom = 710.0
 scale = Vector2(1, 1.13)
 texture = ExtResource("2_vv7r8")
 expand_mode = 1
 
 [node name="RestSiteRLog" type="TextureRect" parent="."]
 layout_mode = 0
-offset_left = 848.0
-offset_top = 433.00003
-offset_right = 1151.0
-offset_bottom = 625.0
+offset_left = 910.0
+offset_top = 509.00003
+offset_right = 1213.0
+offset_bottom = 701.0
 scale = Vector2(1, 1.097)
 texture = ExtResource("3_cw2k3")
 expand_mode = 1
+
+[node name="RestSiteLighting" parent="." instance=ExtResource("4_vv7r8")]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 62.0
+offset_top = 0.0
+offset_right = 62.0
+offset_bottom = 0.0
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="RestSiteLighting"]
+position = Vector2(764, 700)
+scale = Vector2(0.83161145, 0.88239366)
+amount = 1
+texture = ExtResource("5_gmyu7")
+lifetime = 2.0
+local_coords = true
+gravity = Vector2(0, 0)
+scale_amount_min = 0.9
+scale_amount_max = 0.9
+split_scale = true
+scale_curve_x = ExtResource("6_rmray")
+scale_curve_y = ExtResource("7_w4j2g")
+color = Color(0.41168743, 0.4116878, 0, 0.5882353)
+color_ramp = ExtResource("8_4gevy")
+script = ExtResource("5_cw2k3")
+
+[node name="TextureRect" type="TextureRect" parent="RestSiteLighting"]
+layout_mode = 0
+offset_left = 684.00006
+offset_top = 672.0
+offset_right = 1020.00006
+offset_bottom = 947.0
+scale = Vector2(0.545, 0.545)
+texture = ExtResource("10_5vh2x")
+
+[node name="TextureRect2" type="TextureRect" parent="RestSiteLighting"]
+layout_mode = 0
+offset_left = 684.00006
+offset_top = 584.0
+offset_right = 1020.00006
+offset_bottom = 859.0
+scale = Vector2(0.545, 0.545)
+texture = ExtResource("11_rmray")

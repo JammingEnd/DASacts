@@ -1,3 +1,4 @@
+using DASacts.DASactsCode.Acts.Dungeon.Enemies;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -34,7 +35,7 @@ public class ZealotAttackDebuffPower : DASactsPower
     public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource,
         CardPlay? cardPlay)
     {
-        if (dealer.GetPower<ZealotAttackPower>() == null)
+        if (dealer?.Monster is not Zealot)
             return 0;
         return Amount;
     }
@@ -42,7 +43,7 @@ public class ZealotAttackDebuffPower : DASactsPower
     public override async Task AfterDamageReceived(PlayerChoiceContext choiceContext, Creature target, DamageResult result, ValueProp props,
         Creature? dealer, CardModel? cardSource)
     {
-        if (dealer.GetPower<ZealotAttackPower>() != null)
+        if (dealer?.Monster is Zealot)
         {
             _wasHit = true;
         }

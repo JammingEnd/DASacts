@@ -1,0 +1,65 @@
+[gd_scene load_steps=8 format=3 uid="uid://babyokywl2mlb"]
+
+[sub_resource type="Curve" id="Curve_rn5yv"]
+_data = [Vector2(0, 0.531754), 0.0, 2.99665, 0, 0, Vector2(0.300248, 0.969194), 0.0, 0.0, 0, 0, Vector2(0.573201, 0.981517), 0.0, 0.0, 0, 0, Vector2(0.734491, 0.969194), 0.0, 0.0, 0, 0, Vector2(1, 0.0265403), -7.44881, 0.0, 0, 0]
+point_count = 5
+
+[sub_resource type="CurveTexture" id="CurveTexture_t232b"]
+curve = SubResource("Curve_rn5yv")
+
+[sub_resource type="Curve" id="Curve_87ht8"]
+_limits = [-0.5, 0.5, 0.0, 1.0]
+_data = [Vector2(0, -0.020853), 0.0, 0.0, 0, 0, Vector2(0.255583, 0.0194313), 0.0, 0.0, 0, 0, Vector2(0.66005, -0.0298578), 0.0, 0.0, 0, 0, Vector2(1, -0.020853), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_vx503"]
+curve = SubResource("Curve_87ht8")
+
+[sub_resource type="Curve" id="Curve_rbkrs"]
+_data = [Vector2(0, 0.531754), 0.0, 5.89698, 0, 0, Vector2(0.0967742, 1), 0.0, 0.0, 0, 0, Vector2(0.215881, 0.611848), 0.0, 0.0, 0, 0, Vector2(0.327543, 1), 0.0, 0.0, 0, 0, Vector2(0.48139, 0.605687), 0.0, 0.0, 0, 0, Vector2(0.600496, 1), 0.0, 0.0, 0, 0, Vector2(0.751861, 0.544076), -3.66529, -3.66529, 0, 0, Vector2(1, 0), -0.926037, 0.0, 0, 0]
+point_count = 8
+
+[sub_resource type="CurveTexture" id="CurveTexture_8i6v7"]
+curve = SubResource("Curve_rbkrs")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_wcq1f"]
+lifetime_randomness = 0.5
+particle_flag_align_y = true
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(20, 20, 1)
+inherit_velocity_ratio = 1.0
+direction = Vector3(0, -1, 0)
+spread = 12.0
+initial_velocity_min = 100.0
+initial_velocity_max = 200.0
+orbit_velocity_min = -1.0
+orbit_velocity_max = 3.0
+orbit_velocity_curve = SubResource("CurveTexture_vx503")
+gravity = Vector3(10, -20, 0)
+scale_min = 0.7
+scale_curve = SubResource("CurveTexture_8i6v7")
+color = Color(0.54, 0.831333, 1, 1)
+alpha_curve = SubResource("CurveTexture_t232b")
+hue_variation_min = -0.01
+hue_variation_max = 0.01
+
+[node name="RestSiteLighting" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -6.0
+offset_top = -96.0
+offset_right = -6.0
+offset_bottom = -96.0
+
+[node name="FireSparks" type="GPUParticles2D" parent="."]
+position = Vector2(625.99994, 881)
+rotation = -2.5921
+scale = Vector2(0.9058764, -1.0409693)
+amount = 24
+lifetime = 6.0
+preprocess = 6.0
+fixed_fps = 60
+local_coords = true
+trail_lifetime = 0.1
+process_material = SubResource("ParticleProcessMaterial_wcq1f")

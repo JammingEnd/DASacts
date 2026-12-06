@@ -17,9 +17,9 @@ public class DungeonGnomeHigh : CustomMonsterModel
     public override int MaxInitialHp => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 22, 21);
 
     private int SmokeGain = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 6, 5);
-    private int WisdomGain = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 3, 2);
+    private int WisdomGain = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 2, 1);
     private int WisdomBlock = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 12, 11);
-    private int CrashDamage = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 14, 13);
+    private int CrashDamage = AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 10, 9);
 
 
     public override string? CustomVisualPath => "res://DASacts/monsters/dungeon_gnomes/high_gnome.tscn";

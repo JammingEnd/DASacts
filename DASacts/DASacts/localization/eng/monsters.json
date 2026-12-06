@@ -3,6 +3,12 @@
   "DASACTS-DUNGEON_GNOME_DUMB.name": "Dumb Dungeon Gnome",
   "DASACTS-DUNGEON_GNOME_SMART.name": "Smart Dungeon Gnome",
   "DASACTS-DUNGEON_GNOME_HIGH.name": "Baked Dungeon Gnome",
+  "DASACTS-ZOMBIE_DEFAULT.name": "Zombie",
+  "DASACTS-ZOMBIE_HULK.name": "Rot Hulk",
+  "DASACTS-GIANT_BAT.name": "Giant Bat",
+  "DASACTS-LIVING_CAGE.name": "Living Cage",
+  "DASACTS-TORTURE_DEVICE_SPIKES.name": "Torture Device",
+  "DASACTS-TORTURE_DEVICE_WHEEL.name": "Torture Device",
   "DASACTS-ZEALOT.name": "Zealot",
   "DASACTS-EARTH_ELEMENTAL.name": "Earth Elemental",
   "DASACTS-EARTH_ELEMENTAL_BOULDER.name": "Boulder"

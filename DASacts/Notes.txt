@@ -61,13 +61,12 @@ Hallways
     
     Zombie (x3)
         - When a zombie dies, other zombies gain strength and vulnerable
-        #1: small hit + block > multihit x2 > apply weak
+        #1: small hit + block > multihit x2 > apply weak + gain strength
         #2: give a 1 cost "must be played first" status in draw pile > block > big hit > block + gain strength
-        #3: small hit > medium hit + gain vigor > gain vigor
         
     Giant Bat
         - Starts with 2 flying, lowers damage taken and increasing block gained. lower when hit
-         #1: Block + small hit > medium hit > apply weak + block > apply vulnerable 
+         #1: multihit, > block + gain strength > single hit + frail
          
     Living Cage
         - on player turn end, traps a random card from the players hand, turning it into a status card if the players didnt deal enough damage
