@@ -22,13 +22,14 @@ public class BlackSlime : CustomMonsterModel
     private int ApproachDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 11, 10);
     private int EngulfDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 3, 2);
     private int SmackDamage => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 7, 6);
+    private int Start => AscensionHelper.GetValueIfAscension(AscensionLevel.ToughEnemies, 4, 3);
 
     public override string? CustomVisualPath => "res://DASacts/monsters/dungeon_single/black_slime.tscn";
 
     public override async Task AfterAddedToRoom()
     {
         await base.AfterAddedToRoom();
-        await PowerCmd.Apply<BlackSlimePower>(new BlockingPlayerChoiceContext(), Creature, 4, Creature, null);
+        await PowerCmd.Apply<BlackSlimePower>(new BlockingPlayerChoiceContext(), Creature, Start, Creature, null);
     }
     
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
@@ -43,7 +44,11 @@ public class BlackSlime : CustomMonsterModel
         var engulfState = new MoveState(
             "ENGULF",
             EngulfMove, new MultiAttackIntent(EngulfDamage, 3)
-        );        
+        );       
+        var lashState = new MoveState(
+            "LASH",
+            LashMove, new SingleAttackIntent(SmackDamage)
+        );   
         
         var smackState = new MoveState(
             "SMACK",
@@ -51,11 +56,13 @@ public class BlackSlime : CustomMonsterModel
         );
         
         approachState.FollowUpState = engulfState;
-        engulfState.FollowUpState = smackState;
+        engulfState.FollowUpState = lashState;
+        lashState.FollowUpState = smackState;
         smackState.FollowUpState = approachState;
         
         states.Add(approachState);
         states.Add(engulfState);
+        states.Add(lashState);
         states.Add(smackState);
         
         return new  MonsterMoveStateMachine(states, approachState);
@@ -72,6 +79,10 @@ public class BlackSlime : CustomMonsterModel
         await PowerCmd.Apply<BlackSlimePower>(null, Creature, 2, Creature, null);
 
     }    
+    private async Task LashMove(IReadOnlyList<Creature> targets)
+    {
+        await DamageCmd.Attack(SmackDamage).FromMonster(this).Execute(null);
+    }
     
     private async Task SmackMove(IReadOnlyList<Creature> targets)
     {

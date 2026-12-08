@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dhy366xtujlk3"]
+
+[node name="Encounter" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="s2" type="Marker2D" parent="."]
+position = Vector2(1193, 623)
+
+[node name="s1" type="Marker2D" parent="."]
+position = Vector2(1020, 766)
+
+[node name="s4" type="Marker2D" parent="."]
+position = Vector2(1461, 661)
+
+[node name="s3" type="Marker2D" parent="."]
+position = Vector2(1337, 806)
+
+[node name="s5" type="Marker2D" parent="."]
+position = Vector2(1591, 825)
+
+[node name="s6" type="Marker2D" parent="."]
+position = Vector2(1737, 734)

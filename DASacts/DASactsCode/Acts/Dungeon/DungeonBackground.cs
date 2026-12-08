@@ -1,6 +1,8 @@
+using MegaCrit.Sts2.Core.Nodes.Rooms;
+
 namespace DASacts.DASactsCode.Acts.Dungeon;
 
-public class DungeonBackground
+public partial class DungeonBackground : NCombatBackground
 {
-    
+	
 }

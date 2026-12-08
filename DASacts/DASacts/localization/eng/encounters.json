@@ -28,5 +28,7 @@
   "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.loss": "How did {character} die to [gold]{encounter}[/gold]?",
   "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.title": "Earth Elemental",
   "DASACTS-DUNGEON_MASTER_ENCOUNTER.loss": "The game isn't fair, you will never win the dice battle.",
-  "DASACTS-DUNGEON_MASTER_ENCOUNTER.title": "Dungeon Master"
+  "DASACTS-DUNGEON_MASTER_ENCOUNTER.title": "Dungeon Master",
+  "DASACTS-SNAKE_SWARM_ENCOUNTER.loss": "{character} got overwhelmed by a [gold]{encounter}[/gold].",
+  "DASACTS-SNAKE_SWARM_ENCOUNTER.title": "Snake Swarm"
 }

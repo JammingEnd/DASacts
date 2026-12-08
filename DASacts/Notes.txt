@@ -76,3 +76,46 @@ Hallways
         - When under 50% hp, self gain 1 weak every turn
         #1: block + medium hit >  gain strength + block > multihit > small hit
         #2: multihit x2 + gain strength > give a 1 cost that deals damage on turn end > small hit + block > medium hit
+        
+Events:
+    Hidden trap
+        Lose HP -> remove a random card
+        upgrade a card
+        
+    Loop?
+        Gain Doubt
+        lose gold
+      
+    Hidden room
+        gain gold 
+        gain a random common relic
+        
+    Molten corpses
+        gain relic (adds slimes on combat start) -> gain a random relic
+        lose HP -> remove an Attack card
+    
+    Crystal cave
+        Enchant a card (gains replay if you havent taken damage that combat)
+        gain event card <Potent energy crystal> (go to shop on act 2 to gain a magic weapon)
+        
+    Rat migration (group)
+        Fight + rare card reward
+        Lose Maxhp -> gain gold
+        heal 6 hp
+    
+    Magic Mirror
+        chance 
+        1   heal 10 HP
+        2   gain curse (regret)
+        3   upgrade 2 random cards
+        4   gain 69 gold
+        leave
+    
+    Puzzle piece
+        gain event card (deliver at next elite to gain an upgraded rare card) 
+        
+    injured bird
+        lose gold -> draw an extra card at boss and elites
+        heal 8 hp
+        
+    

@@ -1,7 +1,10 @@
 using BaseLib.Abstracts;
+using BaseLib.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Events;
+using MegaCrit.Sts2.Core.Random;
+using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.Unlocks;
 
 namespace DASacts.DASactsCode.Acts.Dungeon;
@@ -32,6 +35,10 @@ public sealed class DungeonAct() : CustomActModel(1)
     protected override string CustomMapMidBgPath => "res://DASacts/images/map/map_bgs/dungeon/map_middle_dungeon.png";
     protected override string CustomMapBotBgPath => "res://DASacts/images/map/map_bgs/dungeon/map_bottom_dungeon.png";
     protected override string CustomBackgroundScenePath => "res://DASacts/scenes/backgrounds/dungeon/dungeon_act_background.tscn";
+    protected override BackgroundAssets CustomGenerateBackgroundAssets(Rng rng)
+    {
+        return new CustomBackgroundAssets(CustomBackgroundScenePath, [], null!);
+    }
     protected override string CustomRestSiteBackgroundPath => "res://DASacts/scenes/backgrounds/dungeon/dungeon_rest_site.tscn";
     
     public override bool IsUnlocked(UnlockState unlockState)

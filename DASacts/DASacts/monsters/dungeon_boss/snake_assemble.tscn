@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://cilhw706hji1q"]
+
+[ext_resource type="Texture2D" uid="uid://bdp1v43ry2tip" path="res://DASacts/monsters/dungeon_boss/snake_assemble.png" id="1_4ih2r"]
+
+[node name="EarthElemental" type="Node2D"]
+scale = Vector2(1.48, 1.48)
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-79, -154.0107)
+scale = Vector2(0.18032427, 0.15294117)
+texture = ExtResource("1_4ih2r")
+centered = false
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -78.37838
+offset_top = -157.0
+offset_right = 80.4054
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -75)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -160)

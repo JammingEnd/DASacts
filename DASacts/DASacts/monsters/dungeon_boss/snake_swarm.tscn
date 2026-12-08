@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://bvonpnwrqrkk4"]
+
+[ext_resource type="Texture2D" uid="uid://dqxu3s6my53nn" path="res://DASacts/monsters/dungeon_boss/snake_swarm.png" id="1_gjyg3"]
+
+[node name="EarthElemental" type="Node2D"]
+scale = Vector2(0.765, 0.765)
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-79, -154.0107)
+scale = Vector2(0.18032427, 0.15294117)
+texture = ExtResource("1_gjyg3")
+centered = false
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -93.04813
+offset_top = -157.0
+offset_right = 89.83957
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -75)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -160)

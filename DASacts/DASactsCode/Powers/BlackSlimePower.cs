@@ -17,6 +17,9 @@ public class BlackSlimePower : DASactsPower
     {
         if (target == Owner)
         {
+            if(cardSource == null)
+                return;
+            
             if (dealer.Block > 0)
             {
                 await CreatureCmd.Damage(choiceContext, dealer, (int)(Amount * 0.5), ValueProp.Unpowered, null, null);

@@ -49,5 +49,11 @@
   "DASACTS-ROLL_FIVE_POWER.title": "Rolled 5",
   "DASACTS-ROLL_SIX_POWER.description": "",
   "DASACTS-ROLL_SIX_POWER.smartDescription": "[gold]Dungeon Master[/gold] gains 1 [gold]Weak[/gold] and [gold]Vulnerable[/gold].",
-  "DASACTS-ROLL_SIX_POWER.title": "Rolled 6"
+  "DASACTS-ROLL_SIX_POWER.title": "Rolled 6",
+  "DASACTS-SNAKE_SWARM_POWER.description": "",
+  "DASACTS-SNAKE_SWARM_POWER.smartDescription": "After {Amount} turn, two [gold]Snake Swarms[/gold] will fuse to form a [gold]Snake Assemble[/gold].",
+  "DASACTS-SNAKE_SWARM_POWER.title": "Swarm Fusion",
+  "DASACTS-SNAKE_ASSEMBLE_POWER.description": "",
+  "DASACTS-SNAKE_ASSEMBLE_POWER.smartDescription": "On Death, will spawn a [gold]Snake Swarm[/gold].",
+  "DASACTS-SNAKE_ASSEMBLE_POWER.title": "Volatile Form"
 }
