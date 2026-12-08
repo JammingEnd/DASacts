@@ -10,6 +10,12 @@
   "DASACTS-TORTURE_DEVICE_SPIKES.name": "Torture Device",
   "DASACTS-TORTURE_DEVICE_WHEEL.name": "Torture Device",
   "DASACTS-ZEALOT.name": "Zealot",
+  "DASACTS-SKULL_SENTRY_RED.name": "Skull Sentry",
+  "DASACTS-SKULL_SENTRY_GREEN.name": "Skull Sentry",
+  "DASACTS-SKULL_SENTRY_BLUE.name": "Skull Sentry",
+  "DASACTS-SKULL_SENTRY_YELLOW.name": "Skull Sentry",
+  "DASACTS-BLACK_SLIME.name": "Black Slime",
   "DASACTS-EARTH_ELEMENTAL.name": "Earth Elemental",
-  "DASACTS-EARTH_ELEMENTAL_BOULDER.name": "Boulder"
+  "DASACTS-EARTH_ELEMENTAL_BOULDER.name": "Boulder",
+  "DASACTS-DUNGEON_MASTER_BOSS.name": "Dungeon...Master??"
 }

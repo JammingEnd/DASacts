@@ -40,16 +40,16 @@ Elite: Black Slime
 Elite: Skull Sentries
     - Multienemy fight
     - There are 4 different skulls (colors)
-    Blue: each turn, a random skull gains 1 dex
+    Blue: each turn, all skull gain 5 block
     Red: each turn, a random skull gains 1 strength
     Yellow: on death, all skulls gain plating
     Green: When hit, all skulls heal a little HP
     
     Cycles;
-    Blue: small multihit x3 > block > apply frail + small hit
-    Red: Apply Vulnerable + all lose 1 strength that turn > medium hit > multihit x2 > give 2 burns
-    Yellow: medium hit > gain strength + block > multihit x2
-    Green: Block > apply weak + multihit x2 > block + small hit > give 3 dazed
+    Blue: dex > give dazed x2 > mulithit x3
+    Red: Apply Vulnerable + Hit > Hit + strength
+    Yellow: Single hit + weak > block + gain strength > multihit x2
+    Green: Block > gain slippery + strength > single attack > heal + single attack 
     
 Hallways
     Dungeon Gnomes (2x)

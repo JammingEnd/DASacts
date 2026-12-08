@@ -69,6 +69,7 @@
         <Folder Include="DASacts\monsters\dungeon_boss\" />
         <Folder Include="DASacts\monsters\dungeon_elites\" />
         <Folder Include="DASacts\monsters\dungeon_single\" />
+        <Folder Include="DASacts\monsters\dungeon_skulls\" />
         <Folder Include="DASacts\monsters\dungeon_zombies\" />
         <Folder Include="DASacts\scenes\backgrounds\dungeon\" />
         <Folder Include="DASacts\scenes\effects\" />

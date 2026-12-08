@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://irg2bbujwqnw"
-path="res://.godot/imported/EARTH_ELEMENTAL.png-f67afa63d6e1ded88e9b89847855437c.ctex"
+uid="uid://bjan8uxdpdiwr"
+path="res://.godot/imported/giant_bat copy.png-a3ef54f665654a4deb97954e9dda1703.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://DASacts/images/ui/run_history/EARTH_ELEMENTAL.png"
-dest_files=["res://.godot/imported/EARTH_ELEMENTAL.png-f67afa63d6e1ded88e9b89847855437c.ctex"]
+source_file="res://DASacts/monsters/dungeon_single/giant_bat copy.png"
+dest_files=["res://.godot/imported/giant_bat copy.png-a3ef54f665654a4deb97954e9dda1703.ctex"]
 
 [params]
 

@@ -21,6 +21,12 @@
   "DASACTS-DEVICE_WEAK.title": "Torture Device",
   "DASACTS-ZEALOT_ELITE.loss": "How did {character} die to [gold]{encounter}[/gold]?",
   "DASACTS-ZEALOT_ELITE.title": "Zealot",
+  "DASACTS-SKULLS_ELITE.loss": "{character} got engulfed in flames by [gold]{encounter}[/gold].",
+  "DASACTS-SKULLS_ELITE.title": "Skull Sentries",
+  "DASACTS-BLACK_SLIME_ELITE.loss": "{character} got dissolved by [gold]{encounter}[/gold]...",
+  "DASACTS-BLACK_SLIME_ELITE.title": "BlackSlime",
   "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.loss": "How did {character} die to [gold]{encounter}[/gold]?",
-  "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.title": "Earth Elemental"
+  "DASACTS-EARTH_ELEMENTAL_ENCOUNTER.title": "Earth Elemental",
+  "DASACTS-DUNGEON_MASTER_ENCOUNTER.loss": "The game isn't fair, you will never win the dice battle.",
+  "DASACTS-DUNGEON_MASTER_ENCOUNTER.title": "Dungeon Master"
 }

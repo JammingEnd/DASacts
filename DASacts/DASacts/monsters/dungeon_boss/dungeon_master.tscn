@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://cd4yrdrcxv4yi"]
+
+[ext_resource type="Texture2D" uid="uid://c8w28lxt8oce7" path="res://DASacts/monsters/dungeon_boss/dungeon_master.png" id="1_e2v1b"]
+
+[node name="EarthElemental" type="Node2D"]
+scale = Vector2(0.935, 0.935)
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-221.39037, -496.25668)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_e2v1b")
+centered = false
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -181.81818
+offset_top = -429.9465
+offset_right = 157.21924
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1.0695187, -222.45988)
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1.0695187, -463.1016)

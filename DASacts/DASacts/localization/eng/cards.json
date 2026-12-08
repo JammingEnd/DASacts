@@ -4,5 +4,7 @@
   "DASACTS-RUBBLE_CARD.description": "Lose 1 [gold]Frail[/gold], can only be played if you have [gold]Block[/gold].\nAt the end of your turn, is this is in your [gold]Hand[/gold], gain 1 [gold]Weak[/gold].",
   "DASACTS-RUBBLE_CARD.title": "Rubble",
   "DASACTS-MAGGOTS_CARD.description": "Gain 2 [gold]Disintegration[/gold].\nMust be played before your other cards.",
-  "DASACTS-MAGGOTS_CARD.title": "Maggots"
+  "DASACTS-MAGGOTS_CARD.title": "Maggots",
+  "DASACTS-NAT_ONE_CARD.description": "Automatically plays when in your [gold]Hand[/gold].\nYour next Attack deals NO damage.",
+  "DASACTS-NAT_ONE_CARD.title": "Nat 1"
 }

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://biy5fsp8uxi8r"
-path="res://.godot/imported/EARTH_ELEMENTAL_outline.png-06dfc4a449cfc3c21a11acf16124c163.ctex"
+uid="uid://bxsh0oloubpbk"
+path="res://.godot/imported/skull_yellow.png-ea91b9ae592386c016ab7a07b6fb1fbe.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://DASacts/images/ui/run_history/EARTH_ELEMENTAL_outline.png"
-dest_files=["res://.godot/imported/EARTH_ELEMENTAL_outline.png-06dfc4a449cfc3c21a11acf16124c163.ctex"]
+source_file="res://DASacts/monsters/dungeon_skulls/skull_yellow.png"
+dest_files=["res://.godot/imported/skull_yellow.png-ea91b9ae592386c016ab7a07b6fb1fbe.ctex"]
 
 [params]
 
